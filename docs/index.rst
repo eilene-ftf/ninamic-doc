@@ -3,12 +3,19 @@
    You can adapt this file completely to your liking, but it should at least
    contain the root `toctree` directive.
 
-ninamic-doc documentation
-=========================
+Documentation for `ninamic`, a DCM library for Python
+=====================================================
 
-Add your content using ``reStructuredText`` syntax. See the
-`reStructuredText <https://www.sphinx-doc.org/en/master/usage/restructuredtext/index.html>`_
-documentation for details.
+
+Project skeleton
+----------------
+
+- Project example
+- API reference
+  - State equations
+    - Neuronal
+    - Hemodynamic
+  - Parameter estimation
 
 
 .. toctree::
@@ -20,7 +27,3 @@ documentation for details.
         Neuronal
         Hemodynamic
       /Parameter estimation
-
-
-
-Hello world! Lorem ipsum etc. etc.
