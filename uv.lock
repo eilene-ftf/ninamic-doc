@@ -324,8 +324,20 @@ dependencies = [
     { name = "sphinx-book-theme" },
 ]
 
+[package.dev-dependencies]
+docs = [
+    { name = "sphinx" },
+    { name = "sphinx-book-theme" },
+]
+
 [package.metadata]
 requires-dist = [
+    { name = "sphinx", specifier = ">=9.2.0" },
+    { name = "sphinx-book-theme", specifier = ">=1.4.0" },
+]
+
+[package.metadata.requires-dev]
+docs = [
     { name = "sphinx", specifier = ">=9.2.0" },
     { name = "sphinx-book-theme", specifier = ">=1.4.0" },
 ]
