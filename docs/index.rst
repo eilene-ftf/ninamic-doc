@@ -12,9 +12,12 @@ Project skeleton
 
 - Project example
 - API reference
+
   - State equations
+
     - Neuronal
     - Hemodynamic
+
   - Parameter estimation
 
 
