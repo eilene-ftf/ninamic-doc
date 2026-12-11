@@ -13,12 +13,12 @@ Project skeleton
 - Project example
 - API reference
 
-   - State equations
+  - State equations
 
-      - Neuronal
-      - Hemodynamic
+    - Neuronal
+    - Hemodynamic
 
-   - Parameter estimation
+  - Parameter estimation
 
 
 .. toctree::
