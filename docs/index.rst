@@ -12,8 +12,15 @@ documentation for details.
 
 
 .. toctree::
-   :maxdepth: 2
+   :maxdepth: 3
    :caption: Contents:
+   project-example
+   /api-reference
+      /state equations
+        Neuronal
+        Hemodynamic
+      /Parameter estimation
+
 
 
 Hello world! Lorem ipsum etc. etc.
